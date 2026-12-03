@@ -6,7 +6,10 @@
 /*!
 \page qtifvehiclefunctions-backends.html
 \title QtIfVehicleFunctions Backends
+\brief Back ends that support interfaces from QtIfVehicleFunctions.
+
 \ingroup qtif_backend_groups
+\meta {toc}{nonessential}
 
 All backends supporting interfaces from QtIfVehicleFunctions
 

@@ -12,4 +12,8 @@ The following back ends are available:
 
 \annotatedlist qtif_backend
 
+The back ends grouped by the module they support:
+
+\annotatedlist qtif_backend_groups
+
 */

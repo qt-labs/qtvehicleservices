@@ -42,22 +42,31 @@ qhp.QtVehicleServices.filterAttributes    = qtvehicleservices $QT_VERSION qtrefd
 qhp.QtVehicleServices.customFilters.Qt.name = QtVehicleServices $QT_VERSION
 qhp.QtVehicleServices.customFilters.Qt.filterAttributes = qtvehicleservices $QT_VERSION
 
-qhp.QtVehicleServices.subprojects         = classes qml examples
+qhp.QtVehicleServices.subprojects         = modules classes qml examples backends
+
+qhp.QtVehicleServices.subprojects.modules.title = Modules
+qhp.QtVehicleServices.subprojects.modules.selectors = group:qtif_modules group:qtif_qmlmodules
+qhp.QtVehicleServices.subprojects.modules.sortPages = true
 
 qhp.QtVehicleServices.subprojects.classes.title = C++ Classes
 qhp.QtVehicleServices.subprojects.classes.indexTitle =  Qt Vehicle Services C++ Classes
-qhp.QtVehicleServices.subprojects.classes.selectors = class fake:headerfile
+qhp.QtVehicleServices.subprojects.classes.selectors = class namespace headerfile
 qhp.QtVehicleServices.subprojects.classes.sortPages = true
 
 qhp.QtVehicleServices.subprojects.qml.title = QML Types
 qhp.QtVehicleServices.subprojects.qml.indexTitle =  Qt Vehicle Services QML Types
-qhp.QtVehicleServices.subprojects.qml.selectors = qmlclass
+qhp.QtVehicleServices.subprojects.qml.selectors = qmltype
 qhp.QtVehicleServices.subprojects.qml.sortPages = true
 
 qhp.QtVehicleServices.subprojects.examples.title = Examples
 qhp.QtVehicleServices.subprojects.examples.indexTitle =  Qt Vehicle Services Examples
-qhp.QtVehicleServices.subprojects.examples.selectors = fake:example
+qhp.QtVehicleServices.subprojects.examples.selectors = example
 qhp.QtVehicleServices.subprojects.examples.sortPages = true
+
+qhp.QtVehicleServices.subprojects.backends.title = Backends
+qhp.QtVehicleServices.subprojects.backends.indexTitle = Qt Vehicle Services Backends
+qhp.QtVehicleServices.subprojects.backends.selectors = group:qtif_backend
+qhp.QtVehicleServices.subprojects.backends.sortPages = true
 
 tagfile                 = qtvehicleservices.tags
 

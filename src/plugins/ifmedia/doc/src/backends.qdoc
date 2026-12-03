@@ -6,7 +6,10 @@
 /*!
 \page qtifmedia-backends.html
 \title QtIfMedia Backends
+\brief Back ends that support interfaces from QtIfMedia.
+
 \ingroup qtif_backend_groups
+\meta {toc}{nonessential}
 
 All backends supporting interfaces from QtIfMedia
 

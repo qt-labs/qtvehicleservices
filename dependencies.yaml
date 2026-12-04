@@ -1,16 +1,16 @@
 dependencies:
   ../../qt/qtdeclarative:
-    ref: 5dbdccd858ef9eb836065c7ec6fae3237a1f5d72
+    ref: 175e0f99b4cf90f32be222729fab6298da6caf28
     required: true
   ../../qt/qtinterfaceframework:
-    ref: 11c9afcca4e4b0c53a4ac8d35b341e5c80f66b7f
+    ref: affb77a7bc93d5a4f4ee6a63022510a82dcf31d3
     required: true
   ../../qt/qtmultimedia:
-    ref: bc3f7cd87ad19c7a06ce71332a7c610ead2ec509
+    ref: 14551ac4fc079eb294efd6a709604ccbd65ec9a3
     required: true
   ../../qt/qtremoteobjects:
-    ref: 16a52cd6b89b43ba0afd841c0fcaa411580a39c9
+    ref: 4448e3ff85ac275af9b1f157e87a95b413de3fc1
     required: true
   ../../qt/qttools:
-    ref: 52447f9eb397efd32793662e142def67c4ac6d44
+    ref: e946398bfa9f9885dff1fec95a817245ed08a73a
     required: false
